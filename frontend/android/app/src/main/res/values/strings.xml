@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">StudyFlow AI</string>
+    <string name="title_activity_main">StudyFlow AI</string>
+    <string name="package_name">com.studyflow.ai</string>
+    <string name="custom_url_scheme">com.studyflow.ai</string>
+</resources>
